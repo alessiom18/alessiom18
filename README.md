@@ -21,6 +21,12 @@ Il brand sotto cui sviluppo infrastrutture software e assistenti intelligenti au
 - **Serena:** Assistente AI multimodale integrato su WhatsApp che gestisce il customer care dei clienti, parla a voce e prende richieste d'ordine in autonomia.
 - **M.A.R.C.O.:** Un assistente AI personale con memoria a lungo termine, configurabile sia in cloud privato che totalmente offline.
 
+### 🔬 Ricerca — AI locale, i sistemi contano più del modello
+Esperimenti riproducibili, dati grezzi, giudizio onesto sui limiti:
+- **[MARINA](https://github.com/alessiom18/marina):** nessun modello risolve tutto da solo (anche un 12B allucina); ma *decomposto* in passi atomici su una lavagna condivisa, una flotta di PC di casa con modelli piccoli ci arriva — e verifica ogni pezzo. Demo live: [marina.sudowai.com](https://marina.sudowai.com)
+- **[local-llm-benchmark](https://github.com/alessiom18/local-llm-benchmark):** "non esiste il modello migliore" — 40 LLM locali su oltre 2000 compiti reali di un gestionale.
+- **[agent-scaffolding-benchmark](https://github.com/alessiom18/agent-scaffolding-benchmark):** l'impalcatura non è neutra — lo stesso modello dentro agenti diversi vince o crolla.
+
 ---
 
 ## 🛠️ Tech Stack & Competenze
