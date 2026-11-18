@@ -23,6 +23,7 @@ Il brand sotto cui sviluppo infrastrutture software e assistenti intelligenti au
 
 ### 🔬 Ricerca — AI locale, i sistemi contano più del modello
 Esperimenti riproducibili, dati grezzi, giudizio onesto sui limiti:
+- **[Interposer](https://interposer.sudowai.com):** ricerca hardware indipendente e autofinanziata per dare più memoria (64–128 GB) alle schede video usate e far girare in locale modelli fino a 120B — pubblichiamo solo numeri verificati sul banco prova.
 - **[MARINA](https://github.com/alessiom18/marina):** nessun modello risolve tutto da solo (anche un 12B allucina); ma *decomposto* in passi atomici su una lavagna condivisa, una flotta di PC di casa con modelli piccoli ci arriva — e verifica ogni pezzo. Demo live: [marina.sudowai.com](https://marina.sudowai.com)
 - **[local-llm-benchmark](https://github.com/alessiom18/local-llm-benchmark):** "non esiste il modello migliore" — 40 LLM locali su oltre 2000 compiti reali di un gestionale.
 - **[agent-scaffolding-benchmark](https://github.com/alessiom18/agent-scaffolding-benchmark):** l'impalcatura non è neutra — lo stesso modello dentro agenti diversi vince o crolla.
@@ -46,4 +47,4 @@ Se stai cercando uno sviluppatore che non sia solo un "esecutore", ma una figura
 Parliamone! 
 
 📫 **Contatti:** alessiomorelli.m18@gmail.com  
-🌐 **Digital Ecosystem:** [sudowai.com](https://sudowai.com) | [smartshop.sudowai.com](https://smartshop.sudowai.com)
+🌐 **Digital Ecosystem:** [sudowai.com](https://sudowai.com) | [smartshop.sudowai.com](https://smartshop.sudowai.com) | [interposer.sudowai.com](https://interposer.sudowai.com)
